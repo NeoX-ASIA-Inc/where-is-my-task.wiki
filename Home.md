@@ -1,5 +1,5 @@
 Welcome to the where-is-my-task wiki!
 
-[[Introduction]]
+[[1. Introduction]]
 
-[[Overall Description]]
+[[2. Overall Description]]
